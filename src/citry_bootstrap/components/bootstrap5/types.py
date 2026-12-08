@@ -32,7 +32,17 @@ VariantWithLink = Literal[
     "light",
     "dark",
     "link",
+    "outline-primary",
+    "outline-secondary",
+    "outline-success",
+    "outline-danger",
+    "outline-warning",
+    "outline-info",
+    "outline-light",
+    "outline-dark",
 ]
+
+PlaceholderSize = Literal["xs", "sm", "lg"]
 
 TextColor = Literal[
     "primary",

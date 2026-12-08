@@ -1,6 +1,6 @@
 from citry import LibraryComponent, merge_attrs
 
-from citry_bootstrap.components.bootstrap5.types import BgColor, Size, Variant
+from citry_bootstrap.components.bootstrap5.types import BgColor, PlaceholderSize, Variant
 
 
 class Placeholder(LibraryComponent):
@@ -8,7 +8,7 @@ class Placeholder(LibraryComponent):
 
     class Kwargs:
         as_: str = "span"
-        size: Size | None = None
+        size: PlaceholderSize | None = None
         bg: BgColor | None = None
         animation: str | None = None
         xs: int | None = None
