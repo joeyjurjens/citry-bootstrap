@@ -1,13 +1,13 @@
 [project]
 name = "citry-bootstrap"
-version = "0.2.0"
+version = "0.2.1"
 description = "Bootstrap 5 components for citry"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
 dependencies = [
-    "citry>=0.5.1",
+    "citry>=1.0.0,<2",
 ]
 authors = [
     { name = "Joey Jurjens", email = "joeyjurjens@gmail.com" }
