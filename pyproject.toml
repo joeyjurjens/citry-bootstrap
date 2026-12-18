@@ -1,6 +1,6 @@
 [project]
 name = "citry-bootstrap"
-version = "0.2.1"
+version = "0.2.2"
 description = "Bootstrap 5 components for citry"
 readme = "README.md"
 requires-python = ">=3.11"

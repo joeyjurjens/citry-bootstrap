@@ -1,6 +1,6 @@
 from typing import NamedTuple
 
-from citry import LibraryComponent, Markup, SlotInput, merge_attrs
+from citry import LibraryComponent, SlotInput, merge_attrs
 
 from citry_bootstrap.components.bootstrap5.types import NOT_PROVIDED, NavVariant
 from citry_bootstrap.text import slugify
@@ -289,7 +289,6 @@ class Tab(LibraryComponent):
 
     def on_render(self):
         result, error = yield
-        content = str(result)
         context = self._render_context
         parent_tabs: list[dict] = context["parent_tabs"]
         is_active = context["active"]
@@ -303,7 +302,7 @@ class Tab(LibraryComponent):
                 "disabled": context["disabled"],
                 "is_active": is_active,
                 "aria_selected": "true" if is_active else "false",
-                "content": Markup(content.strip()),
+                "content": result,
             }
         )
         return None

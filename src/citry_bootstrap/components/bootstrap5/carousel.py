@@ -1,4 +1,4 @@
-from citry import LibraryComponent, Markup, SlotInput, merge_attrs
+from citry import LibraryComponent, SlotInput, merge_attrs
 
 from citry_bootstrap.components.bootstrap5.types import (
     NOT_PROVIDED,
@@ -60,7 +60,6 @@ class Carousel(LibraryComponent):
 
     def on_render(self):
         result, error = yield
-        content = str(result)
         context = self._render_context
         items: list[dict] = context["items"]
 
@@ -79,7 +78,7 @@ class Carousel(LibraryComponent):
                 "attrs": context["attrs"],
                 "items": items,
             },
-            slots={"default": Markup(content)},
+            slots={"default": result},
         )
 
 
